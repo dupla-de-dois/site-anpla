@@ -6,6 +6,9 @@
       .then((response) => response.text())
       .then((data) => {
         document.querySelector("#footer").innerHTML = data;
+
+        document.getElementById("current-year").textContent =
+          new Date().getFullYear();
       })
       .catch((error) => console.error("Erro ao carregar o footer:", error));
   });

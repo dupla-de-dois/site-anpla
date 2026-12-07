@@ -297,3 +297,17 @@ tbody th { color: var(--ink); font-weight: 600; }
 tbody td strong { color: var(--accent); font-family: var(--display); }
 tbody tr:hover { background: var(--soft); }
 .updated { margin-top: 1.5rem; font-size: .88rem; color: var(--muted); }
+
+/* Seguro Viagem: cartões das seguradoras */
+.insurer { text-align: center; align-items: center; }
+.insurer-logo { display: grid; place-items: center; width: 100%; height: 96px; margin-bottom: 1rem; border-radius: 16px; background: #fff; border: 1px solid var(--line); overflow: hidden; }
+.insurer-logo img { width: 170px; height: 96px; object-fit: cover; }
+.insurer.pricing-item h3 { font-size: 1.25rem; letter-spacing: -0.01em; text-transform: none; color: var(--ink); }
+.insurer p { color: var(--muted); font-size: .98rem; margin: .7rem 0 1.5rem; flex: 1; }
+.insurer.pricing-item .btn-buy { background: linear-gradient(100deg, var(--accent), var(--accent-2)); box-shadow: var(--shadow-red); }
+.insurer .btn-buy .icon { width: 20px; height: 20px; }
+.soft .steps li::before { box-shadow: var(--shadow-red), 0 0 0 8px var(--soft); }
+.navmenu li:has(> .nav-cta) + li:has(> .nav-cta) { margin-left: -.9rem; }
+@media (max-width: 980px) { .navmenu li:has(> .nav-cta) + li:has(> .nav-cta) { margin-left: 0; } }
+.actions.compact { gap: .7rem; }
+.actions.compact > a { padding-inline: 1.35rem; gap: .4rem; }

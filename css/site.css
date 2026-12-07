@@ -148,9 +148,9 @@ section.soft { background: var(--soft); }
 .stats { margin-top: clamp(-5.5rem, -7vw, -4rem); padding: 0 0 1rem; z-index: 2; }
 .stats ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
 .stats li { display: flex; gap: 1rem; align-items: center; background: #fff; border-radius: var(--radius); padding: 1.4rem 1.5rem; box-shadow: var(--shadow); border: 1px solid var(--line); }
-.stats .ico { margin: 0; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
+.stats .ico { margin: 0; flex: none; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
 .stats strong { display: block; font-family: var(--display); color: var(--ink); font-size: 1.12rem; line-height: 1.25; letter-spacing: -0.01em; }
-.stats div span { color: var(--muted); font-size: .9rem; line-height: 1.4; display: block; }
+.stats li div span { color: var(--muted); font-size: .9rem; line-height: 1.4; display: block; }
 @media (max-width: 860px) { .stats ul { grid-template-columns: 1fr; } }
 
 .checks li { position: relative; padding: .6rem 0 .6rem 2.4rem; }

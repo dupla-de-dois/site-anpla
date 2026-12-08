@@ -311,3 +311,11 @@ tbody tr:hover { background: var(--soft); }
 @media (max-width: 980px) { .navmenu li:has(> .nav-cta) + li:has(> .nav-cta) { margin-left: 0; } }
 .actions.compact { gap: .7rem; }
 .actions.compact > a { padding-inline: 1.35rem; gap: .4rem; }
+
+/* SEO: selo dentro do H1 da Home e texto corrido em páginas institucionais */
+.hero h1 .badge { display: flex; width: max-content; max-width: 100%; font-family: var(--font); letter-spacing: 0; line-height: 1.65; }
+.prose h3 { font-size: 1.3rem; }
+.legal-page h2 { font-size: 1.5rem; margin: 2.2rem 0 .8rem; }
+.legal-page ul { list-style: disc; padding-left: 1.3rem; margin-bottom: 1rem; }
+.legal-page li { margin-bottom: .4rem; }
+.legal-page .wrap { max-width: 50rem; }

@@ -76,6 +76,15 @@
       produto = "seguro_estagiario";
       var plano = /Plano \d+/.exec(a.getAttribute("aria-label") || "");
       opcao = plano ? plano[0] : a.classList.contains("nav-cta") ? "Menu" : (a.textContent || "").trim();
+    } else if (/wa\.me|api\.whatsapp\.com/.test(a.href) || a.protocol === "mailto:" || a.protocol === "tel:") {
+      // Contato por WhatsApp, e-mail ou telefone: evento "clique_contato"
+      var sec = a.closest("section[id], header, footer");
+      window.dataLayer.push({
+        event: "clique_contato",
+        contato_canal: a.protocol === "mailto:" ? "email" : a.protocol === "tel:" ? "telefone" : "whatsapp",
+        contato_local: a.id === "fixed-whats" ? "botao_flutuante" : sec ? sec.id || sec.tagName.toLowerCase() : ""
+      });
+      return;
     } else {
       return;
     }

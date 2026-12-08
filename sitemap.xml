@@ -2,17 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://anplacorretora.com/seguro-estagiario.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://anplacorretora.com/assets/imgs/seguro-estagiario-social.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://anplacorretora.com/seguro-viagem.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://anplacorretora.com/assets/imgs/seguro-viagem-social.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://anplacorretora.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://anplacorretora.com/assets/imgs/social-share.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://anplacorretora.com/politica-de-privacidade.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Seguro Viagem: Cotação Online Nacional e Internacional | ANPLA</title>
+    <title>Seguro Viagem Internacional e Nacional: Cotação Online | ANPLA</title>
     <meta name="description" content="Faça a cotação do seguro viagem online com Porto Seguro, Omint e SulAmérica. Assistência médica 24h, bagagem e cancelamento em viagens nacionais e internacionais." />
     <meta name="author" content="ANPLA Consultoria e Corretora de Seguros" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -16,7 +16,7 @@
     <meta property="og:image" content="https://anplacorretora.com/assets/imgs/seguro-viagem-social.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="ANPLA Corretora de Seguros" />
+    <meta property="og:site_name" content="ANPLA Consultoria e Corretora de Seguros" />
     <meta property="og:locale" content="pt_BR" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Seguro Viagem | Compare e Contrate Online – ANPLA" />
@@ -41,6 +41,10 @@
     <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#252525" />
     <link rel="preload" href="assets/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin />
@@ -57,9 +61,12 @@
       "@id": "https://anplacorretora.com/#organization",
       "name": "ANPLA Consultoria e Corretora de Seguros",
       "url": "https://anplacorretora.com/",
-      "logo": "https://anplacorretora.com/assets/icons/favicon-32x32.png",
+      "legalName": "ANPLA Consultoria e Corretora de Seguros Ltda",
+      "alternateName": ["ANPLA", "ANPLA Corretora de Seguros"],
+      "logo": "https://anplacorretora.com/assets/imgs/logo-anpla.png",
       "image": "https://anplacorretora.com/assets/imgs/social-share.jpg",
-      "description": "Corretora de seguros especializada em soluções personalizadas para pessoas e empresas",
+      "description": "Corretora de seguros com soluções personalizadas para pessoas e empresas e atendimento online em todo o Brasil",
+      "hasMap": "https://maps.app.goo.gl/ASg8sVo7isK63NUs9",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Ramon Monleon, 11 - Sala 106",
@@ -70,7 +77,12 @@
       },
       "telephone": "+5521982843665",
       "email": "anpla@anplacorretora.com",
-      "openingHours": "Mo-Fr 09:00-18:00",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00:00",
+        "closes": "18:00:00"
+      },
       "priceRange": "$$",
       "founder": {
         "@type": "Person",
@@ -116,14 +128,15 @@
         "@id": "https://anplacorretora.com/#organization"
       },
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-08",
       "description": "Seguro viagem nacional e internacional: o que cobre, quando é obrigatório, como contratar e cotação online com Porto Seguro, Omint e SulAmérica.",
       "primaryImageOfPage": "https://anplacorretora.com/assets/imgs/seguro-viagem-social.jpg",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://anplacorretora.com/#website",
         "url": "https://anplacorretora.com/",
-        "name": "ANPLA Corretora de Seguros"
+        "name": "ANPLA Consultoria e Corretora de Seguros",
+        "alternateName": ["ANPLA", "anplacorretora.com"]
       }
     },
     {
@@ -197,7 +210,7 @@
           "name": "O seguro viagem é obrigatório?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Para os países europeus do Espaço Schengen, sim: é exigido seguro com cobertura mínima de € 30.000 para despesas médicas e repatriação, válido durante toda a estadia. Outros países também podem exigir o seguro na entrada. Mesmo quando não é obrigatório, ele é altamente recomendado, porque o atendimento médico no exterior costuma ser caro."
+            "text": "Para os países europeus do Espaço Schengen, sim: é exigido seguro com cobertura mínima de € 30.000 para despesas médicas e repatriação, válido durante toda a estadia, seja qual for a duração da viagem. A Argentina exige seguro médico de estrangeiros desde 2025. Mesmo quando não é obrigatório, o seguro é altamente recomendado, porque o atendimento médico no exterior costuma ser caro."
           }
         },
         {
@@ -205,7 +218,7 @@
           "name": "O que o seguro viagem cobre?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Em viagens ao exterior, todo seguro viagem inclui despesas médicas, hospitalares e odontológicas, traslado médico, regresso sanitário e traslado de corpo. Conforme o plano, também pode cobrir extravio de bagagem, cancelamento ou interrupção da viagem, atraso de voo, morte acidental e invalidez por acidente."
+            "text": "Em viagens ao exterior, todo seguro viagem inclui, no mínimo, a cobertura de despesas médicas, hospitalares e/ou odontológicas. Conforme o plano, também pode cobrir traslado médico, regresso sanitário, traslado de corpo, extravio de bagagem, cancelamento ou interrupção da viagem, atraso de voo, morte acidental e invalidez por acidente."
           }
         },
         {
@@ -258,6 +271,22 @@
         },
         {
           "@type": "Question",
+          "name": "Preciso do ETIAS para viajar à Europa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ainda não. Em dezembro de 2026, o ETIAS, a autorização eletrônica de viagem para a Europa, não está em funcionamento e não tem data oficial de início. Quando começar, ele não substituirá o seguro viagem, porque é uma autorização de entrada, e não um seguro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O PB4 (CDAM) substitui o seguro viagem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O certificado, gratuito e pedido pelo gov.br, dá acesso apenas à rede pública de saúde de Portugal, Itália e Cabo Verde. Ele não cobre hospitais privados, outros países do roteiro, traslado médico, regresso ao Brasil, bagagem nem cancelamento, e a emissão pode levar até 90 dias."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "O seguro do cartão de crédito substitui o seguro viagem?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -279,40 +308,6 @@
             "@type": "Answer",
             "text": "Depois da confirmação do pagamento, o bilhete de seguro (voucher) é enviado para o seu e-mail. Leve uma cópia impressa ou no celular durante a viagem."
           }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "Como contratar o seguro viagem",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Escolha a seguradora",
-          "text": "Clique em Porto Seguro, Omint ou SulAmérica para abrir a cotação online da seguradora.",
-          "url": "https://anplacorretora.com/seguro-viagem.html#steps"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Informe os dados da viagem",
-          "text": "Preencha o destino, as datas de ida e volta e a idade dos viajantes.",
-          "url": "https://anplacorretora.com/seguro-viagem.html#steps"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Compare os planos e pague",
-          "text": "Veja as coberturas e os valores de cada plano, escolha o ideal e faça o pagamento online.",
-          "url": "https://anplacorretora.com/seguro-viagem.html#steps"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Receba o bilhete por e-mail",
-          "text": "Com o pagamento confirmado, o bilhete de seguro chega ao seu e-mail e você já pode viajar protegido.",
-          "url": "https://anplacorretora.com/seguro-viagem.html#steps"
         }
       ]
     }
@@ -439,19 +434,19 @@
               <span class="insurer-logo"><img src="assets/imgs/partners/20.webp" alt="Logo da Porto Seguro" width="130" height="130" loading="lazy" /></span>
               <h3>Seguro Viagem Porto Seguro</h3>
               <p>Uma das maiores seguradoras do Brasil, com planos para viagens nacionais e internacionais.</p>
-              <a href="http://www.porto.vc/VIAGEM_230B8J_dcfd8a50a3784abbbd8e38880a7e52f4" target="_blank" rel="noopener" id="calcular-porto-seguro" class="btn-buy" data-seguradora="Porto Seguro">Calcular Porto Seguro <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              <a href="http://www.porto.vc/VIAGEM_230B8J_dcfd8a50a3784abbbd8e38880a7e52f4" target="_blank" rel="noopener sponsored" id="calcular-porto-seguro" class="btn-buy" data-seguradora="Porto Seguro">Calcular Porto Seguro <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             </li>
             <li class="pricing-item insurer reveal" style="--d:0.1s">
               <span class="insurer-logo"><img src="assets/imgs/partners/19.webp" alt="Logo da Omint" width="130" height="130" loading="lazy" /></span>
               <h3>Seguro Viagem Omint</h3>
               <p>Grupo com tradição em saúde no Brasil, com seguro viagem para destinos nacionais e internacionais.</p>
-              <a href="https://broker.omintseguroviagem.com.br/Cotacao?SalesChannelType=SID&amp;SalesChannelCode=ANPLA&amp;UserName=anpla@anplacorretora.com&amp;hdnDiscountCoupon=undefined&amp;ambiente=OS" target="_blank" rel="noopener" id="calcular-omint" class="btn-buy" data-seguradora="Omint">Calcular Omint <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              <a href="https://broker.omintseguroviagem.com.br/Cotacao?SalesChannelType=SID&amp;SalesChannelCode=ANPLA&amp;UserName=anpla@anplacorretora.com&amp;hdnDiscountCoupon=undefined&amp;ambiente=OS" target="_blank" rel="noopener sponsored" id="calcular-omint" class="btn-buy" data-seguradora="Omint">Calcular Omint <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             </li>
             <li class="pricing-item insurer reveal" style="--d:0.2s">
               <span class="insurer-logo"><img src="assets/imgs/partners/27.webp" alt="Logo da SulAmérica" width="130" height="130" loading="lazy" /></span>
               <h3>Seguro Viagem SulAmérica</h3>
               <p>Seguradora brasileira com mais de um século de história e planos para diferentes destinos.</p>
-              <a href="https://portal.sulamericaseguros.com.br/seguroviagem?idLink=CPJ883Q" target="_blank" rel="noopener" id="calcular-sulamerica" class="btn-buy" data-seguradora="SulAmérica">Calcular SulAmérica <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              <a href="https://portal.sulamericaseguros.com.br/seguroviagem?idLink=CPJ883Q" target="_blank" rel="noopener sponsored" id="calcular-sulamerica" class="btn-buy" data-seguradora="SulAmérica">Calcular SulAmérica <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             </li>
           </ul>
           <p class="note reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>
@@ -502,10 +497,11 @@
             </li>
           </ul>
           <p class="note reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>
-            No Brasil, o seguro viagem é regulamentado pela Susep (Resolução CNSP nº 315/2014). Em
-            viagens ao exterior, todo plano inclui pelo menos <strong>despesas médicas, hospitalares e
-            odontológicas, traslado médico, regresso sanitário e traslado de corpo</strong>. Consulte
-            sempre as condições gerais do plano antes de contratar.</span>
+            No Brasil, o seguro viagem é regulamentado e fiscalizado pela Susep. Pelas regras em vigor
+            (Circular Susep nº 667/2022), todo plano para viagem internacional inclui pelo menos a
+            cobertura de <strong>despesas médicas, hospitalares e/ou odontológicas</strong>. As demais
+            coberturas, como traslado médico, regresso sanitário e traslado de corpo, variam conforme
+            o plano. Consulte sempre as condições gerais antes de contratar.</span>
           </p>
         </div>
       </section>
@@ -518,19 +514,27 @@
             <h2>O seguro viagem é <span class="grad">obrigatório</span>?</h2>
             <p style="margin-top:1.2rem">
               Para a <strong>Europa</strong>, sim. Os países do Espaço Schengen, como Portugal, Espanha,
-              França, Itália e Alemanha, exigem do visitante um seguro viagem com
+              França, Itália e Alemanha, exigem um seguro viagem com
               <strong>cobertura mínima de € 30.000</strong> para despesas médicas e repatriação, válido
-              durante toda a estadia. O comprovante pode ser solicitado na imigração.
+              durante toda a estadia, seja qual for a duração da viagem. O comprovante pode ser
+              solicitado na imigração.
             </p>
             <p>
               Outros países também exigem o seguro para a entrada. Antes de embarcar, confira as regras
-              no consulado do destino e veja <a href="#coberturas">o que o seguro viagem cobre</a>.
+              no consulado do destino e no Portal Consular do Itamaraty e veja
+              <a href="#coberturas">o que o seguro viagem cobre</a>.
             </p>
             <ul class="checks">
-              <li><strong>Europa (Espaço Schengen):</strong> obrigatório, com cobertura mínima de € 30.000</li>
+              <li><strong>Europa (Espaço Schengen):</strong> obrigatório, com cobertura mínima de € 30.000, para qualquer período de estadia</li>
+              <li><strong>Argentina:</strong> desde maio de 2025 (Decreto 366/2025), estrangeiros devem ter seguro médico válido durante toda a estadia</li>
               <li><strong>Demais destinos internacionais:</strong> recomendado mesmo quando não é exigido, pelo alto custo do atendimento médico no exterior</li>
               <li><strong>Viagens pelo Brasil:</strong> opcional, indicado para quem não tem plano de saúde com cobertura nacional</li>
             </ul>
+            <p class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>
+              <strong>ETIAS:</strong> a autorização eletrônica de viagem para a Europa ainda não está em
+              funcionamento (dezembro de 2026) e não tem data oficial de início. Ela não é um seguro e
+              não dispensa o seguro viagem. Desconfie de sites que já cobram pelo ETIAS.</span>
+            </p>
             <a href="#cotacao" class="btn" style="margin-top:1.4rem">Fazer cotação <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </div>
@@ -628,11 +632,11 @@
           </details>
           <details class="reveal">
             <summary><h3>O seguro viagem é obrigatório?</h3></summary>
-            <p>Para os países europeus do Espaço Schengen, sim: é exigido seguro com cobertura mínima de € 30.000 para despesas médicas e repatriação, válido durante toda a estadia. Outros países também podem exigir o seguro na entrada. Mesmo quando não é obrigatório, ele é altamente recomendado, porque o atendimento médico no exterior costuma ser caro.</p>
+            <p>Para os países europeus do Espaço Schengen, sim: é exigido seguro com cobertura mínima de € 30.000 para despesas médicas e repatriação, válido durante toda a estadia, seja qual for a duração da viagem. A Argentina exige seguro médico de estrangeiros desde 2025. Mesmo quando não é obrigatório, o seguro é altamente recomendado, porque o atendimento médico no exterior costuma ser caro.</p>
           </details>
           <details class="reveal">
             <summary><h3>O que o seguro viagem cobre?</h3></summary>
-            <p>Em viagens ao exterior, todo seguro viagem inclui despesas médicas, hospitalares e odontológicas, traslado médico, regresso sanitário e traslado de corpo. Conforme o plano, também pode cobrir extravio de bagagem, cancelamento ou interrupção da viagem, atraso de voo, morte acidental e invalidez por acidente.</p>
+            <p>Em viagens ao exterior, todo seguro viagem inclui, no mínimo, a cobertura de despesas médicas, hospitalares e/ou odontológicas. Conforme o plano, também pode cobrir traslado médico, regresso sanitário, traslado de corpo, extravio de bagagem, cancelamento ou interrupção da viagem, atraso de voo, morte acidental e invalidez por acidente.</p>
           </details>
           <details class="reveal">
             <summary><h3>Qual é o melhor seguro viagem?</h3></summary>
@@ -657,6 +661,14 @@
           <details class="reveal">
             <summary><h3>O seguro viagem cobre doenças preexistentes?</h3></summary>
             <p>Depende do plano. Alguns planos incluem cobertura para episódios de crise de doenças preexistentes, com limites próprios. Confira as condições gerais do plano escolhido ou fale com a nossa equipe antes de contratar.</p>
+          </details>
+          <details class="reveal">
+            <summary><h3>Preciso do ETIAS para viajar à Europa?</h3></summary>
+            <p>Ainda não. Em dezembro de 2026, o ETIAS, a autorização eletrônica de viagem para a Europa, não está em funcionamento e não tem data oficial de início. Quando começar, ele não substituirá o seguro viagem, porque é uma autorização de entrada, e não um seguro.</p>
+          </details>
+          <details class="reveal">
+            <summary><h3>O PB4 (CDAM) substitui o seguro viagem?</h3></summary>
+            <p>Não. O certificado, gratuito e pedido pelo gov.br, dá acesso apenas à rede pública de saúde de Portugal, Itália e Cabo Verde. Ele não cobre hospitais privados, outros países do roteiro, traslado médico, regresso ao Brasil, bagagem nem cancelamento, e a emissão pode levar até 90 dias.</p>
           </details>
           <details class="reveal">
             <summary><h3>O seguro do cartão de crédito substitui o seguro viagem?</h3></summary>
@@ -694,7 +706,7 @@
               <li>Suporte por WhatsApp e e-mail, de segunda a sexta</li>
             </ul>
             <p style="margin-top:1.2rem">Conheça também o <a href="seguro-estagiario.html">seguro estagiário obrigatório</a>, com contratação online.</p>
-            <p class="updated">Conteúdo atualizado em <time datetime="2026-12-07">7 de dezembro de 2026</time>.</p>
+            <p class="updated">Conteúdo atualizado em <time datetime="2026-12-08">8 de dezembro de 2026</time>.</p>
           </div>
           <img class="art reveal" style="--d:.15s" src="assets/icons/team.svg" alt="Ilustração de uma equipe trabalhando unida" width="500" height="500" loading="lazy" />
         </div>
@@ -727,6 +739,7 @@
           <li><a href="https://www.instagram.com/anplacorretora/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://www.facebook.com/ANPLAcorretora/" target="_blank" rel="noopener">Facebook</a></li>
           <li><a href="https://www.linkedin.com/company/anplacorretora/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
         </ul>
         <p class="legal">&copy; <span id="current-year">2026</span> ANPLA Consultoria e Corretora de Seguros. CNPJ 32.711.154/0001-88. Todos os direitos reservados.</p>
       </div>

@@ -61,4 +61,30 @@
       frame.appendChild(iframe);
     });
   }
+
+  // Contagem de cliques nos botões de cotação e contratação.
+  // Envia o evento "clique_cotacao" ao Google Tag Manager (dataLayer).
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var produto, opcao;
+    if (a.dataset.seguradora) {
+      produto = "seguro_viagem";
+      opcao = a.dataset.seguradora;
+    } else if (a.href.indexOf("bpc.capemisa.com.br") !== -1) {
+      produto = "seguro_estagiario";
+      var plano = /Plano \d+/.exec(a.getAttribute("aria-label") || "");
+      opcao = plano ? plano[0] : a.classList.contains("nav-cta") ? "Menu" : (a.textContent || "").trim();
+    } else {
+      return;
+    }
+    var secao = a.closest("section[id], header, footer");
+    window.dataLayer.push({
+      event: "clique_cotacao",
+      cotacao_produto: produto,
+      cotacao_opcao: opcao,
+      cotacao_local: secao ? secao.id || secao.tagName.toLowerCase() : ""
+    });
+  });
 })();
